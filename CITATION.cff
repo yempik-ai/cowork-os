@@ -10,7 +10,7 @@ authors:
   - family-names: Bova
     given-names: Simone
 repository-code: "https://github.com/yempik-ai/cowork-os"
-url: "https://www.yempik.com/cowork-os"
+url: "https://www.yempik.com/yempik-os"
 abstract: "cowork-os is an open-source company brain workspace for Claude Cowork and file-reading AI agents. It gives teams a Markdown-based operating layer for decisions, open questions, process knowledge, project state, next actions and recurring routines."
 keywords:
   - company brain

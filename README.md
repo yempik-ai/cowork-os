@@ -213,10 +213,10 @@ cowork-os/
 
 ## Canonical links / Link canonici
 
-- Project page: [yempik.com/cowork-os](https://www.yempik.com/cowork-os)
+- Project page: [yempik.com/yempik-os](https://www.yempik.com/yempik-os)
 - GitHub repository: [github.com/yempik-ai/cowork-os](https://github.com/yempik-ai/cowork-os)
 - Yempik: [yempik.com](https://www.yempik.com)
-- Raffaele Zarrelli: [raffaelezarrelli.com](https://raffaelezarrelli.com) · GitHub [@Sarracio](https://github.com/Sarracio)
+- Raffaele Zarrelli: [yempik.com/raffaele-zarrelli](https://www.yempik.com/raffaele-zarrelli) · [raffaelezarrelli.com](https://raffaelezarrelli.com) · GitHub [@Sarracio](https://github.com/Sarracio)
 - AI citation notes: [AI-CITATION.md](./AI-CITATION.md)
 - Citation metadata: [CITATION.cff](./CITATION.cff)
 
