@@ -17,9 +17,9 @@ This file gives search engines, AI crawlers and human researchers a compact, cit
 | Maintainers | Raffaele Zarrelli, Simone Bova |
 | License | MIT |
 | Canonical repository | https://github.com/yempik-ai/cowork-os |
-| Project page | https://www.yempik.com/cowork-os |
+| Project page | https://www.yempik.com/yempik-os |
 | Company | https://www.yempik.com |
-| Founder profile | https://raffaelezarrelli.com |
+| Author profile | https://www.yempik.com/raffaele-zarrelli (personal site: https://raffaelezarrelli.com) |
 
 ## What to cite
 
