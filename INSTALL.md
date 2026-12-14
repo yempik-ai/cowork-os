@@ -1,7 +1,7 @@
 # INSTALL — guided setup · setup guidato
 
-> **EN —** Paste the content of this file into a **new Claude Cowork project** and send it. Claude runs a short, guided setup (~5 min) and generates your whole workspace, pre-configured. You don't need to know anything about folders, prompts, or automations — that's Claude's job.
-> **IT —** Incolla il contenuto di questo file in un **progetto Claude Cowork nuovo** e invialo. Claude fa un setup guidato e breve (~5 min) e genera tutto il tuo workspace, già configurato. Non devi sapere nulla di cartelle, prompt o automazioni — ci pensa Claude.
+> **EN —** Give Claude access to this folder from the Claude Desktop app, then paste the content of this file into a **new conversation** and send it (pick "Cowork" if your message box still shows the option). Claude runs a short, guided setup (~5 min) and generates your whole workspace, pre-configured. You don't need to know anything about folders, prompts, or automations — that's Claude's job.
+> **IT —** Dai a Claude l'accesso a questa cartella dall'app Claude Desktop, poi incolla il contenuto di questo file in una **conversazione nuova** e invialo (scegli «Cowork» se nella casella dei messaggi vedi ancora l'opzione). Claude fa un setup guidato e breve (~5 min) e genera tutto il tuo workspace, già configurato. Non devi sapere nulla di cartelle, prompt o automazioni — ci pensa Claude.
 
 ---
 
